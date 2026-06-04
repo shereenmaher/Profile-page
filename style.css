@@ -1,0 +1,264 @@
+/*start of nav bar styling*/
+.nav-bar{
+    background-color:#000000 ;
+    height: 70px;
+    width: auto;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     
+}
+h1{
+   font-size: 36px;
+   margin-left: 160px;
+}
+.nav-links{
+    color: white;
+    list-style: none;
+    text-decoration: none;/*this doesn't work why!*/
+    font-size: 29px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 130px;      
+}
+.link{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;    
+}
+.signout-button{
+    color: white;
+    font-size: 18px;
+    background-color:#1ba3b9;
+    width: 120px;
+    height: 30px;
+    font-weight: bold;
+    margin-left: 400px;  
+}/*end of navbar styling*/
+/*styling of big continer*/
+.container{
+    
+    width: 1200px;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-left: 400px;
+    margin-top: 40px;
+    
+}
+.info-education-card{
+   /* background-color: green;*/
+    width: 650px;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.info-card{
+    width: 650px;
+    height: 550px;
+}
+.info-card-header{
+    background-color: #17a2b8;
+    width: 648px;
+    height: 150px;
+    border: 2px solid #17a2b8;
+}
+.profile{
+    border-radius: 50%;
+    height: 110px;
+    width: 110px;
+    font-size: 100px;
+    margin-left: 30px;
+    margin-top: 100px;
+    padding: 0px;
+}
+.info-card-body{
+    width: 616px;
+    height: 345px;
+    border: 3px solid silver;
+    border-top: none;
+    display: flex;
+    flex-direction: column; 
+    padding-left: 30px; 
+    padding-top: 50px;
+}
+h2{
+    font-size: 36px; 
+}
+.location{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 24px;
+    margin-top: -30px;
+}
+h4{
+    font-size: 22px;
+    margin-top: 8px;
+    margin-bottom: 4px;
+}
+.edit-profile{
+   display: flex;
+    align-items: center;
+    gap:12px; 
+    font-size: 20px;
+    color: #085394;/*it didn't change the href color! why?*/
+    margin-top: 20px;
+}
+#profile-href-style{
+    color:#085394;
+}
+.education-card{
+    width: 646px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+}
+.education-header{
+    background-color: #333333;
+    width: 646px;
+    height: 60px;
+}
+#education{
+    color: white;
+    margin-left: 30px;
+}
+.education-body{
+    border: 3px solid silver;
+    border-bottom: none;
+    height: 130px;
+    padding-left: 30px;
+}
+#coding-dojo-p{
+    font-size: 24px;
+}
+#period-p{
+    color: silver;
+    font-size: 20px;
+}
+#belt-p{
+    font-size: 20px;
+}
+.connections-card{
+    width: 300px;
+    height: 790px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.connections-request-card{
+    width: 300px;
+    height: 300px;
+}
+
+.connections-request-header{
+    background-color: #333333;
+    width: 300px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.connections-req-count{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 28px;
+    background-color: silver;
+}
+#connections-request{
+    color: white;
+}
+.connections-request-body{
+    width: 296px;
+    height: 218px;
+    border: 3px solid silver;
+    display: flex;
+    flex-direction: column;
+   
+}
+.line{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+#accept{
+    width:40px;
+    height: 40px;
+    margin-right: -30px;
+}
+#close{
+    width:40px;
+    height: 40px;
+    
+}
+h5{
+    font-size: 24px;
+}
+.icon-size-req{
+    font-size: 48px;
+}
+.your-connections-card{
+    width: 300px;
+    height: 400px;
+}
+.your-connections-header{
+    width: 300px;
+    height: 80px;
+    background-color: #333333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+.your-connections-button{
+    border-radius: 50%;
+    width:80px;
+    height: 40px;
+    font-size: 24px;
+    background-color: silver;
+}
+#your-connections-style{
+    color: white;
+}
+.your-connections-body{
+    width: 296px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border: 3px solid silver;
+  
+}
+.first-line{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 10px;
+    height: 50px;
+}
+.name-style{
+    padding-left: 18px;
+}
+.connections-footer{
+    width: 281px;
+    height: 55px;
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+    border: 3px solid silver;
+     
+}
+.view-more{
+    color: #085394;
+    font-size: 24px;
+    
+}
