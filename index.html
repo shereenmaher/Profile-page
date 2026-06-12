@@ -38,7 +38,7 @@
           <!--end of info card header-->
           <!--start of info card body-->
           <div class="info-card-body">
-            <h2>Jane Doe</h2>
+            <h2 id="jane">Jane Doe</h2>
             <div class="location">
               <i class="fa-solid fa-location-dot font location-icon"></i>
               <h3>Seatlle</h3>
@@ -47,7 +47,7 @@
             <h4>Master Of Shadows and The Internet!</h4>
             <div class="edit-profile">
               <i class="fa-solid fa-gear"></i>
-              <a id="profile-href-style" href="#" target="_blank"
+              <a onclick="change(this,'#jane')" id="profile-href-style" href="#"
                 >edit Profile</a
               >
             </div>
@@ -56,7 +56,7 @@
         </div>
         <!--end of info card-->
 
-        <!--start of education ard-->
+        <!--start of education card-->
         <div class="education-card">
           <div class="education-header">
             <h3 id="education">Education</h3>
@@ -75,33 +75,37 @@
         <!--start of connections request card-->
         <div class="connections-request-card">
           <div class="connections-request-header">
-            <button class="connections-req-count">2</button>
+            <button id="connections-request-count" class="connections-req-count">2</button>
             <h4 id="connections-request">Connection Requests</h4>
           </div><!--end of connections req header-->
           <div class="connections-request-body">
-            <div class="line">
+            <div id="todd" class="line">
               <i class="btn icon fa-solid fa-circle-user icon-size-req"></i>
               <h5>Todd E</h5>
               <img
+                onclick="hide(this,'#todd','#connectionsCountButton','#connections-request-count')"
                 id="accept"
                 src="./1614282895__icons/icons/accept-circle.png"
                 alt="accept"
               />
               <img
+                onclick="hideClose(this,'#todd','#connections-request-count')"
                 id="close"
                 src="./1614282895__icons/icons/close-circle.png"
                 alt="close"
               />
             </div>
-            <div class="line">
+            <div id="phill" class="line">
               <i class="btn icon fa-solid fa-circle-user icon-size-req"></i>
               <h5>Phill K</h5>
               <img
+                onclick="hide(this,'#phill','#connectionsCountButton','#connections-request-count')"
                 id="accept"
                 src="./1614282895__icons/icons/accept-circle.png"
                 alt="accept"
               />
               <img
+                onclick="hideClose(this,'#phill','#connections-request-count')"
                 id="close"
                 src="./1614282895__icons/icons/close-circle.png"
                 alt="close"
@@ -114,7 +118,7 @@
         <!--start of the your connections card-->
         <div class="your-connections-card">
             <div class="your-connections-header">
-                <button class="your-connections-button">500+</button>
+                <button id="connectionsCountButton" class="your-connections-button">418</button>
                 <h4 id="your-connections-style">Your Connections</h4>
             </div>
             <div class="your-connections-body">
@@ -144,5 +148,6 @@
       <!--end of the connections container-->
     </div>
     <!--end of big container-->
+    <script src="./main.js"></script>
   </body>
 </html>
